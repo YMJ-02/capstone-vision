@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+env/
+venv/
+ENV/
+edgesafe-venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local data / 학습 데이터 (대용량, 별도 관리)
+*.jsonl
+recordings/
+data/
+datasets/
+
+# Arduino 빌드 산출물
+*.bin
+*.elf
+build/
+.pio/
+
+# 임시 디버그 출력
+dump.bin
+*.dump
